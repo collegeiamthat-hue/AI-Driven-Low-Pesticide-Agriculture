@@ -1,0 +1,17 @@
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+
+# Dataset files (avoid uploading large datasets)
+data/
+
+# Model weights
+*.pt
